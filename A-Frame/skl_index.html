@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <base href="../">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>Alte HsBo Bsp</title>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+
+            <div class="logo-group">
+
+                <a href="index.html" class="logo">
+                    <img src="img/Logo_Wuppertal.jpg" alt="Logo">
+                </a>
+
+                <div class="logo">
+                    <h1>
+                        <span>Bundesgartenschau</span>
+                        <span>Wuppertal</span>
+                    </h1>
+                </div>
+
+            </div>
+            <div id="dropdown-menu"></div>
+        </div>
+    </header>
+
+    <main>
+        <div class="main-dropdown" style="padding: 16px; background: #f7f7f7;">
+            <label for="pageSelect" style="font-weight:600; margin-right:8px;">A-Frame auswählen:</label>
+            <select id="pageSelect" style="padding: 8px; font-size: 1rem;">
+                <option value="A-Frame/index.html">Index</option>
+                <option value="A-Frame/Beispiel1.html">Beispiel 1</option>
+                <option value="A-Frame/Beispiel2.html">Beispiel 2</option>
+            </select>
+        </div>
+        <iframe id="aframeViewer" src="A-Frame/index.html" title="Embedded content" style="border:0;width:100%;height:calc(100vh - 64px);" frameborder="0" scrolling="auto"></iframe>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <a href="index.html">Startseite</a>
+            <a href="ueber-uns.html">Über uns</a>
+            <a href="impressum.html">Impressum</a>
+        </div>
+    </footer>
+
+    <script src="scripts/dropdown.js"></script>
+    
+</body>
+</html>
