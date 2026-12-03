@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+    <link rel="stylesheet" href="css/style.css?v=6">
+    
+
+
+    <title>BUGA</title>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+
+            <div class="logo-group">
+
+                <a href="index.html" class="logo">
+                    <img src="img/Logo_Wuppertal.jpg" alt="Logo">
+                </a>
+
+                <div class="logo">
+                    <h1>
+                        <span>Bundesgartenschau</span>
+                        <span>Wuppertal</span>
+                    </h1>
+                </div>
+
+            </div>
+            <div id="dropdown-menu"></div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Bundesgartenschau Wuppertal</h1>
+            <p><a class="editor-link" href="includes/marker-editor.html">Marker erstellen</a></p>
+        </section>
+        <section class="map-section" aria-label="BUGA-Karte">
+            <div id="map" role="application" aria-label="Interaktive Karte der BUGA"></div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <a href="index.html">Startseite</a>
+            <a href="ueber-uns.html">Über uns</a>
+            <a href="impressum.html">Impressum</a>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="scripts/dropdown.js"></script>
+    <script src="scripts/map.js?v=14"></script>
+
+</body>
+
+</html>
